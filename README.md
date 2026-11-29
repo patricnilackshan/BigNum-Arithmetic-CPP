@@ -53,15 +53,15 @@ Public-key cryptosystems such as RSA work with integers of 512, 1024, 2048 bits 
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/BigNum-Arithmetic-Library.git
-cd BigNum-Arithmetic-Library
-g++ -o BigNumCalculator BigNumCalculator.cpp
+git clone https://github.com/patricnilackshan/bignum-arithmetic-cpp.git
+cd bignum-arithmetic-cpp
+g++ -o BigNumCalculator src/BigNumCalculator.cpp
 ./BigNumCalculator
 ```
 
 On Windows:
 ```cmd
-g++ -o BigNumCalculator.exe BigNumCalculator.cpp
+g++ -o BigNumCalculator.exe src\BigNumCalculator.cpp
 BigNumCalculator.exe
 ```
 
@@ -71,7 +71,7 @@ The program first runs the demonstration suite, then enters interactive mode. Ty
 
 ### Library API
 
-`BigNumCalculator.cpp` contains both the `BigNum` class and a `main()` function. To reuse the class in another program, copy the class definition (or move it into a header) rather than including the `.cpp` file directly.
+`src/BigNumCalculator.cpp` contains both the `BigNum` class and a `main()` function. To reuse the class in another program, copy the class definition (or move it into a header) rather than including the `.cpp` file directly.
 
 ```cpp
 // Create BigNum objects
@@ -109,7 +109,7 @@ Result: 259106859
 
 | Modular addition | Modular multiplication | Modular inverse |
 |:---:|:---:|:---:|
-| ![addmod](screenshots/addmod_screenshot.png) | ![mulmod](screenshots/mulmod_screenshot.png) | ![inverse](screenshots/inverse.png) |
+| ![addmod](docs/images/addmod-screenshot.png) | ![mulmod](docs/images/mulmod-screenshot.png) | ![inverse](docs/images/inverse.png) |
 
 ### Design Architecture
 
@@ -177,12 +177,14 @@ function extgcd(a, b):
 ## Project Structure
 
 ```
-BigNum-Arithmetic-Library/
-├── BigNumCalculator.cpp           # BigNum class, demonstration suite and interactive calculator
-├── screenshots/
-│   ├── addmod_screenshot.png      # Modular addition demonstration
-│   ├── mulmod_screenshot.png      # Modular multiplication demonstration
-│   └── inverse.png                # Modular inverse calculation example
+bignum-arithmetic-cpp/
+├── src/
+│   └── BigNumCalculator.cpp       # BigNum class, demonstration suite and interactive calculator
+├── docs/
+│   └── images/
+│       ├── addmod-screenshot.png  # Modular addition demonstration
+│       ├── mulmod-screenshot.png  # Modular multiplication demonstration
+│       └── inverse.png            # Modular inverse calculation example
 ├── README.md
 └── LICENSE
 ```
