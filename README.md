@@ -53,8 +53,8 @@ Public-key cryptosystems such as RSA work with integers of 512, 1024, 2048 bits 
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/bignum-arithmetic-cpp.git
-cd bignum-arithmetic-cpp
+git clone https://github.com/patricnilackshan/BigNum-Arithmetic-CPP.git
+cd BigNum-Arithmetic-CPP
 g++ -o BigNumCalculator src/BigNumCalculator.cpp
 ./BigNumCalculator
 ```
@@ -177,7 +177,7 @@ function extgcd(a, b):
 ## Project Structure
 
 ```
-bignum-arithmetic-cpp/
+BigNum-Arithmetic-CPP/
 ├── src/
 │   └── BigNumCalculator.cpp       # BigNum class, demonstration suite and interactive calculator
 ├── docs/
